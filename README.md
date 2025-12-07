@@ -73,3 +73,12 @@ If you're into data compression, algorithms, or system-level programming, I’d 
  Feel free to drop feedback, improvements, or ideas in the comments.
 
 #cpp #dsa #filecompression #huffman #projects #computerScience #algorithms #datastructures #cplusplus #codingjourney #programmingProjects
+![compress](https://github.com/user-attachments/assets/2fd049a4-729f-4fc2-abee-171bc5be5889)
+![input](https://github.com/user-attachments/assets/8562ec7e-8c82-41bd-a7cd-6c0c34a84634)
+![encoded](https://github.com/user-attachments/assets/06350a07-9aa9-4391-9ebc-cb587e489163)
+![decoded](https://github.com/user-attachments/assets/59ba52a8-9b90-4531-b1b3-b89962ffb5fb)
+![size](https://github.com/user-attachments/assets/e780da1a-45e1-4486-a310-0bb986220f56)
+
+
+
+
